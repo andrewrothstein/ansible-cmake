@@ -1,6 +1,6 @@
 ---
 # defaults file for cmake
-cmake_ver: 4.5.1
+cmake_ver: 4.5.2
 cmake_mirror: https://github.com/Kitware/CMake/releases/download
 cmake_arch_map:
   aarch64: aarch64
@@ -1004,3 +1004,15 @@ cmake_checksums:
     linux-x86_64: sha256:83b71181fb62b4fe8f26067a9321448572e7a43bd04ff6c7f54a24c33698f16d
     # https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1-linux-aarch64.tar.gz
     linux-aarch64: sha256:3bec208f11ed96c173032eeaf97937c54dd246acefee22acd7794a6b4e70d536
+  # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-SHA-256.txt
+  '4.5.2':
+    # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-i386.zip
+    windows-i386: sha256:31752c2d7c7ece0fd5bd3173517bb182733f029e16f1c6798e0dadf4a81edc5f
+    # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-windows-x86_64.zip
+    windows-x86_64: sha256:146cb18047db605762c0ac1297fc52236d6d03ac0b866a40bbd680534d96d01d
+    # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.tar.gz
+    macos-universal: sha256:55d0cc30ab949dfa074a84cce5b90b45554ed035e032cd6470bc8dae09e86778
+    # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-x86_64.tar.gz
+    linux-x86_64: sha256:0a00a79ae6bf9f829d9b88a9b1a770db7a5d6fc188cc18cdec698916ec9c257a
+    # https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-linux-aarch64.tar.gz
+    linux-aarch64: sha256:293b43e1be5c99147cdbe5eac3b217991df9da70657f45f04bf017d809faf553
