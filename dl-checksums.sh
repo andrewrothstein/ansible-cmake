@@ -42,4 +42,6 @@ dl_ver() {
     dl $ver $lchecksums linux aarch64
 }
 
-dl_ver ${1:-4.5.1}
+for v in "${@:-4.5.2}"; do
+    dl_ver "$v"
+done
